@@ -1,0 +1,80 @@
+image: python:3.12
+
+stages:
+  - format
+  - security
+  - files
+  - validation
+  - complexity
+
+format_check:
+  stage: format
+  before_script:
+    - pip install black
+  script:
+    - echo "Checking code formatting with black..."
+    - black --check . || (echo "❌ Code formatting check failed. Please run 'black .' to format your code." && exit 1)
+    - echo "✅ Code formatting check passed!"
+  only:
+    - merge_requests
+    - main
+
+security_check:
+  stage: security
+  script:
+    - echo "Checking for sensitive files..."
+    - |
+      if git diff --name-only origin/main $CI_COMMIT_SHA | grep -q ".env$"; then
+        echo "❌ Error: .env file detected in commit. Remove it and add to .gitignore"
+        exit 1
+      fi
+    - echo "✅ No sensitive files found in commit!"
+  only:
+    - merge_requests
+    - main
+
+protected_files:
+  stage: files
+  variables:
+    GIT_DEPTH: 0  # Get full git history
+  script:
+    - echo "Checking protected files..."
+    - |
+      PROTECTED_FILES=("config.yaml")
+      for file in "${PROTECTED_FILES[@]}"; do
+        if git diff --name-only origin/main $CI_COMMIT_SHA | grep -q "$file"; then
+          echo "❌ Error: $file has been modified. This file is protected and should not be changed."
+          exit 1
+        fi
+      done
+    - echo "✅ No protected files were modified!"
+    - echo "Checking required file updates..."
+    - |
+      # Check if .gitlab-ci.yml remains unchanged
+      git fetch origin main
+      if ! diff <(git show origin/main:.gitlab-ci.yml) <(git show $CI_COMMIT_SHA:.gitlab-ci.yml) >/dev/null 2>&1; then
+        echo "❌ Error: .gitlab-ci.yml has been modified. This file should not be changed."
+        exit 1
+      fi
+    - echo "✅ All file checks passed!"
+  only:
+    - merge_requests
+    - main
+
+
+function_length_check:
+  stage: complexity
+  before_script:
+    - pip install flake8 flake8-functions mccabe
+  script:
+    - echo "Checking function length..."
+    - |
+      # Max function length of 50 lines
+      flake8 . --max-complexity=10 --max-function-length=50 \
+        --select=C901 \
+        --per-file-ignores="__init__.py:F401" \
+        || (echo "❌ Some functions are too long (>50 lines) or too complex. Please refactor them." && exit 1)
+    - echo "✅ All functions are within acceptable length!"
+  only:
+    - merge_requests
+    - main

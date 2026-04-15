@@ -1,0 +1,499 @@
+location_id,clinic_name,room_number
+1,"Valentine, Johnson and Rose",968
+2,"Flynn, Marshall and Sellers",790
+3,"Flynn, Marshall and Sellers",629
+4,"Flynn, Marshall and Sellers",962
+5,Estrada LLC,534
+6,"Valentine, Johnson and Rose",896
+7,"Valentine, Johnson and Rose",999
+8,"Valentine, Johnson and Rose",459
+9,"Flynn, Marshall and Sellers",607
+10,"Valentine, Johnson and Rose",148
+11,"Valentine, Johnson and Rose",894
+12,"Flynn, Marshall and Sellers",185
+13,"Valentine, Johnson and Rose",346
+14,Martinez-Ortiz,434
+15,Estrada LLC,428
+16,"Flynn, Marshall and Sellers",314
+17,"Valentine, Johnson and Rose",242
+18,Martinez-Ortiz,562
+19,Martinez-Ortiz,643
+20,Martinez-Ortiz,517
+21,Estrada LLC,747
+22,"Flynn, Marshall and Sellers",773
+23,Estrada LLC,393
+24,"Flynn, Marshall and Sellers",312
+25,Estrada LLC,202
+26,"Flynn, Marshall and Sellers",495
+27,Estrada LLC,605
+28,"Valentine, Johnson and Rose",321
+29,"Valentine, Johnson and Rose",861
+30,"Flynn, Marshall and Sellers",973
+31,Martinez-Ortiz,802
+32,"Flynn, Marshall and Sellers",817
+33,Martinez-Ortiz,453
+34,"Flynn, Marshall and Sellers",252
+35,"Valentine, Johnson and Rose",403
+36,"Flynn, Marshall and Sellers",614
+37,"Valentine, Johnson and Rose",515
+38,Martinez-Ortiz,192
+39,Martinez-Ortiz,550
+40,"Valentine, Johnson and Rose",349
+41,Estrada LLC,696
+42,Martinez-Ortiz,599
+43,Estrada LLC,996
+44,"Valentine, Johnson and Rose",939
+45,Estrada LLC,442
+46,Estrada LLC,399
+47,"Valentine, Johnson and Rose",412
+48,"Flynn, Marshall and Sellers",156
+49,Martinez-Ortiz,532
+50,Estrada LLC,840
+51,"Valentine, Johnson and Rose",189
+52,Estrada LLC,217
+53,"Valentine, Johnson and Rose",879
+54,"Flynn, Marshall and Sellers",293
+55,Estrada LLC,434
+56,"Valentine, Johnson and Rose",944
+57,"Flynn, Marshall and Sellers",869
+58,"Valentine, Johnson and Rose",386
+59,"Valentine, Johnson and Rose",160
+60,"Flynn, Marshall and Sellers",788
+61,Estrada LLC,837
+62,"Flynn, Marshall and Sellers",853
+63,"Flynn, Marshall and Sellers",786
+64,"Flynn, Marshall and Sellers",842
+65,Martinez-Ortiz,796
+66,"Flynn, Marshall and Sellers",768
+67,"Flynn, Marshall and Sellers",279
+68,"Valentine, Johnson and Rose",989
+69,Martinez-Ortiz,705
+70,"Valentine, Johnson and Rose",982
+71,"Valentine, Johnson and Rose",776
+72,Martinez-Ortiz,207
+73,"Flynn, Marshall and Sellers",885
+74,Estrada LLC,256
+75,Estrada LLC,957
+76,"Valentine, Johnson and Rose",708
+77,Martinez-Ortiz,767
+78,"Valentine, Johnson and Rose",510
+79,Estrada LLC,294
+80,"Valentine, Johnson and Rose",543
+81,Estrada LLC,257
+82,Martinez-Ortiz,103
+83,"Flynn, Marshall and Sellers",777
+84,Estrada LLC,604
+85,Martinez-Ortiz,246
+86,Estrada LLC,249
+87,Estrada LLC,896
+88,"Flynn, Marshall and Sellers",350
+89,"Valentine, Johnson and Rose",220
+90,"Valentine, Johnson and Rose",263
+91,"Valentine, Johnson and Rose",342
+92,Estrada LLC,113
+93,Martinez-Ortiz,727
+94,"Flynn, Marshall and Sellers",222
+95,"Flynn, Marshall and Sellers",256
+96,Estrada LLC,437
+97,"Flynn, Marshall and Sellers",115
+98,"Valentine, Johnson and Rose",276
+99,"Flynn, Marshall and Sellers",207
+100,Estrada LLC,777
+101,Estrada LLC,673
+102,"Valentine, Johnson and Rose",721
+103,"Valentine, Johnson and Rose",735
+104,"Flynn, Marshall and Sellers",746
+105,"Flynn, Marshall and Sellers",355
+106,Martinez-Ortiz,889
+107,Martinez-Ortiz,527
+108,Estrada LLC,810
+109,Estrada LLC,640
+110,"Valentine, Johnson and Rose",367
+111,"Valentine, Johnson and Rose",458
+112,Estrada LLC,899
+113,"Flynn, Marshall and Sellers",759
+114,"Valentine, Johnson and Rose",182
+115,"Flynn, Marshall and Sellers",452
+116,"Flynn, Marshall and Sellers",908
+117,"Flynn, Marshall and Sellers",673
+118,Martinez-Ortiz,594
+119,Martinez-Ortiz,855
+120,Martinez-Ortiz,827
+121,"Flynn, Marshall and Sellers",119
+122,Estrada LLC,474
+123,"Valentine, Johnson and Rose",327
+124,"Flynn, Marshall and Sellers",342
+125,"Valentine, Johnson and Rose",114
+126,Martinez-Ortiz,456
+127,Martinez-Ortiz,682
+128,Martinez-Ortiz,282
+129,Estrada LLC,270
+130,"Valentine, Johnson and Rose",659
+131,"Flynn, Marshall and Sellers",937
+132,Estrada LLC,919
+133,"Valentine, Johnson and Rose",299
+134,"Valentine, Johnson and Rose",865
+135,Estrada LLC,311
+136,"Flynn, Marshall and Sellers",811
+137,"Flynn, Marshall and Sellers",566
+138,Estrada LLC,633
+139,"Valentine, Johnson and Rose",680
+140,"Valentine, Johnson and Rose",394
+141,"Flynn, Marshall and Sellers",515
+142,Estrada LLC,880
+143,Martinez-Ortiz,498
+144,"Flynn, Marshall and Sellers",113
+145,"Flynn, Marshall and Sellers",757
+146,"Flynn, Marshall and Sellers",989
+147,"Flynn, Marshall and Sellers",645
+148,Martinez-Ortiz,823
+149,Estrada LLC,702
+150,Martinez-Ortiz,138
+151,"Valentine, Johnson and Rose",102
+152,Martinez-Ortiz,104
+153,"Valentine, Johnson and Rose",194
+154,"Flynn, Marshall and Sellers",148
+155,Estrada LLC,689
+156,"Valentine, Johnson and Rose",775
+157,"Valentine, Johnson and Rose",419
+158,"Valentine, Johnson and Rose",820
+159,"Valentine, Johnson and Rose",907
+160,"Valentine, Johnson and Rose",623
+161,"Flynn, Marshall and Sellers",848
+162,Estrada LLC,724
+163,Estrada LLC,253
+164,Estrada LLC,487
+165,Martinez-Ortiz,534
+166,"Flynn, Marshall and Sellers",221
+167,"Valentine, Johnson and Rose",641
+168,Martinez-Ortiz,787
+169,"Flynn, Marshall and Sellers",408
+170,"Flynn, Marshall and Sellers",359
+171,Martinez-Ortiz,674
+172,"Flynn, Marshall and Sellers",224
+173,Martinez-Ortiz,347
+174,Estrada LLC,223
+175,Estrada LLC,567
+176,Martinez-Ortiz,140
+177,Estrada LLC,599
+178,Martinez-Ortiz,296
+179,"Flynn, Marshall and Sellers",675
+180,"Flynn, Marshall and Sellers",467
+181,Estrada LLC,528
+182,"Valentine, Johnson and Rose",183
+183,Estrada LLC,509
+184,Estrada LLC,146
+185,"Flynn, Marshall and Sellers",135
+186,Martinez-Ortiz,641
+187,Estrada LLC,548
+188,Martinez-Ortiz,663
+189,Estrada LLC,619
+190,"Flynn, Marshall and Sellers",340
+191,"Flynn, Marshall and Sellers",118
+192,Estrada LLC,592
+193,Martinez-Ortiz,533
+194,Estrada LLC,750
+195,Martinez-Ortiz,757
+196,Martinez-Ortiz,159
+197,Martinez-Ortiz,649
+198,"Flynn, Marshall and Sellers",146
+199,"Flynn, Marshall and Sellers",818
+200,Martinez-Ortiz,687
+201,Estrada LLC,461
+202,"Flynn, Marshall and Sellers",172
+203,Martinez-Ortiz,678
+204,Estrada LLC,141
+205,Martinez-Ortiz,474
+206,Martinez-Ortiz,792
+207,"Valentine, Johnson and Rose",272
+208,"Valentine, Johnson and Rose",654
+209,"Valentine, Johnson and Rose",933
+210,Estrada LLC,800
+211,Martinez-Ortiz,358
+212,Estrada LLC,149
+213,"Flynn, Marshall and Sellers",201
+214,Estrada LLC,648
+215,"Flynn, Marshall and Sellers",921
+216,"Valentine, Johnson and Rose",953
+217,"Valentine, Johnson and Rose",872
+218,Martinez-Ortiz,617
+219,Estrada LLC,602
+220,Martinez-Ortiz,383
+221,Martinez-Ortiz,803
+222,"Flynn, Marshall and Sellers",736
+223,Martinez-Ortiz,206
+224,"Valentine, Johnson and Rose",713
+225,"Flynn, Marshall and Sellers",710
+226,"Valentine, Johnson and Rose",217
+227,Martinez-Ortiz,838
+228,"Flynn, Marshall and Sellers",714
+229,Martinez-Ortiz,215
+230,"Flynn, Marshall and Sellers",304
+231,"Valentine, Johnson and Rose",371
+232,"Valentine, Johnson and Rose",428
+233,"Valentine, Johnson and Rose",931
+234,Estrada LLC,712
+235,"Valentine, Johnson and Rose",975
+236,Martinez-Ortiz,402
+237,"Flynn, Marshall and Sellers",331
+238,"Valentine, Johnson and Rose",978
+239,Estrada LLC,299
+240,Estrada LLC,864
+241,"Flynn, Marshall and Sellers",329
+242,"Flynn, Marshall and Sellers",265
+243,Martinez-Ortiz,779
+244,"Valentine, Johnson and Rose",315
+245,"Valentine, Johnson and Rose",422
+246,Estrada LLC,238
+247,"Valentine, Johnson and Rose",554
+248,"Valentine, Johnson and Rose",762
+249,"Valentine, Johnson and Rose",608
+250,Estrada LLC,390
+251,"Flynn, Marshall and Sellers",707
+252,"Valentine, Johnson and Rose",285
+253,"Valentine, Johnson and Rose",280
+254,Martinez-Ortiz,650
+255,"Flynn, Marshall and Sellers",877
+256,"Flynn, Marshall and Sellers",328
+257,"Valentine, Johnson and Rose",271
+258,Martinez-Ortiz,491
+259,Martinez-Ortiz,463
+260,Estrada LLC,832
+261,"Valentine, Johnson and Rose",338
+262,Martinez-Ortiz,996
+263,Martinez-Ortiz,515
+264,"Flynn, Marshall and Sellers",733
+265,"Flynn, Marshall and Sellers",884
+266,Estrada LLC,699
+267,Martinez-Ortiz,543
+268,Martinez-Ortiz,668
+269,Estrada LLC,373
+270,"Valentine, Johnson and Rose",784
+271,"Flynn, Marshall and Sellers",584
+272,Estrada LLC,607
+273,"Flynn, Marshall and Sellers",402
+274,"Flynn, Marshall and Sellers",719
+275,"Flynn, Marshall and Sellers",587
+276,"Valentine, Johnson and Rose",650
+277,Estrada LLC,230
+278,"Valentine, Johnson and Rose",722
+279,Martinez-Ortiz,640
+280,"Valentine, Johnson and Rose",700
+281,"Flynn, Marshall and Sellers",168
+282,"Flynn, Marshall and Sellers",461
+283,"Flynn, Marshall and Sellers",588
+284,"Valentine, Johnson and Rose",487
+285,Estrada LLC,504
+286,"Flynn, Marshall and Sellers",987
+287,Martinez-Ortiz,197
+288,"Flynn, Marshall and Sellers",613
+289,Estrada LLC,925
+290,"Valentine, Johnson and Rose",624
+291,Estrada LLC,334
+292,Estrada LLC,928
+293,"Flynn, Marshall and Sellers",880
+294,Estrada LLC,482
+295,"Valentine, Johnson and Rose",511
+296,Martinez-Ortiz,450
+297,"Flynn, Marshall and Sellers",850
+298,"Valentine, Johnson and Rose",635
+299,"Valentine, Johnson and Rose",661
+300,Estrada LLC,359
+301,"Valentine, Johnson and Rose",274
+302,Martinez-Ortiz,272
+303,"Valentine, Johnson and Rose",803
+304,Estrada LLC,118
+305,Martinez-Ortiz,435
+306,Martinez-Ortiz,916
+307,Estrada LLC,916
+308,Martinez-Ortiz,304
+309,Martinez-Ortiz,177
+310,Estrada LLC,753
+311,"Valentine, Johnson and Rose",897
+312,"Flynn, Marshall and Sellers",233
+313,"Flynn, Marshall and Sellers",468
+314,Estrada LLC,906
+315,Martinez-Ortiz,419
+316,Estrada LLC,992
+317,"Flynn, Marshall and Sellers",549
+318,Martinez-Ortiz,622
+319,Estrada LLC,391
+320,"Flynn, Marshall and Sellers",592
+321,Estrada LLC,924
+322,"Flynn, Marshall and Sellers",604
+323,Martinez-Ortiz,305
+324,Estrada LLC,293
+325,Estrada LLC,187
+326,Estrada LLC,791
+327,Martinez-Ortiz,899
+328,Estrada LLC,297
+329,"Valentine, Johnson and Rose",904
+330,"Valentine, Johnson and Rose",963
+331,Martinez-Ortiz,473
+332,"Flynn, Marshall and Sellers",127
+333,"Valentine, Johnson and Rose",562
+334,Martinez-Ortiz,728
+335,"Valentine, Johnson and Rose",549
+336,"Flynn, Marshall and Sellers",838
+337,"Flynn, Marshall and Sellers",443
+338,"Valentine, Johnson and Rose",389
+339,"Flynn, Marshall and Sellers",957
+340,"Flynn, Marshall and Sellers",154
+341,Estrada LLC,309
+342,Estrada LLC,538
+343,Martinez-Ortiz,375
+344,Estrada LLC,431
+345,Estrada LLC,714
+346,Estrada LLC,977
+347,"Valentine, Johnson and Rose",416
+348,"Flynn, Marshall and Sellers",136
+349,Martinez-Ortiz,520
+350,Martinez-Ortiz,235
+351,"Valentine, Johnson and Rose",559
+352,"Valentine, Johnson and Rose",313
+353,Martinez-Ortiz,604
+354,"Flynn, Marshall and Sellers",709
+355,Martinez-Ortiz,117
+356,Estrada LLC,748
+357,"Flynn, Marshall and Sellers",149
+358,"Flynn, Marshall and Sellers",162
+359,"Flynn, Marshall and Sellers",776
+360,"Flynn, Marshall and Sellers",166
+361,Estrada LLC,549
+362,Estrada LLC,642
+363,Martinez-Ortiz,716
+364,"Flynn, Marshall and Sellers",920
+365,Martinez-Ortiz,675
+366,"Flynn, Marshall and Sellers",915
+367,"Flynn, Marshall and Sellers",192
+368,"Flynn, Marshall and Sellers",498
+369,Estrada LLC,376
+370,"Valentine, Johnson and Rose",961
+371,Martinez-Ortiz,176
+372,Martinez-Ortiz,403
+373,Estrada LLC,458
+374,Estrada LLC,881
+375,"Flynn, Marshall and Sellers",323
+376,Estrada LLC,848
+377,Estrada LLC,652
+378,Estrada LLC,268
+379,Martinez-Ortiz,493
+380,"Valentine, Johnson and Rose",811
+381,Estrada LLC,561
+382,"Flynn, Marshall and Sellers",347
+383,"Flynn, Marshall and Sellers",683
+384,"Flynn, Marshall and Sellers",704
+385,"Valentine, Johnson and Rose",780
+386,"Flynn, Marshall and Sellers",278
+387,"Flynn, Marshall and Sellers",494
+388,Estrada LLC,574
+389,Estrada LLC,209
+390,Martinez-Ortiz,362
+391,"Valentine, Johnson and Rose",288
+392,Martinez-Ortiz,148
+393,"Flynn, Marshall and Sellers",581
+394,Martinez-Ortiz,233
+395,"Flynn, Marshall and Sellers",134
+396,"Flynn, Marshall and Sellers",763
+397,"Flynn, Marshall and Sellers",237
+398,Estrada LLC,879
+399,"Flynn, Marshall and Sellers",779
+400,"Flynn, Marshall and Sellers",936
+401,Estrada LLC,554
+402,Martinez-Ortiz,600
+403,Martinez-Ortiz,381
+404,Estrada LLC,165
+405,"Valentine, Johnson and Rose",202
+406,Estrada LLC,203
+407,"Flynn, Marshall and Sellers",381
+408,Estrada LLC,649
+409,Martinez-Ortiz,385
+410,"Valentine, Johnson and Rose",257
+411,"Valentine, Johnson and Rose",785
+412,Martinez-Ortiz,586
+413,Estrada LLC,768
+414,"Flynn, Marshall and Sellers",489
+415,"Valentine, Johnson and Rose",478
+416,Estrada LLC,453
+417,Martinez-Ortiz,348
+418,Estrada LLC,167
+419,"Flynn, Marshall and Sellers",945
+420,Martinez-Ortiz,833
+421,"Valentine, Johnson and Rose",875
+422,"Valentine, Johnson and Rose",691
+423,Estrada LLC,635
+424,"Flynn, Marshall and Sellers",767
+425,Estrada LLC,396
+426,"Flynn, Marshall and Sellers",303
+427,"Valentine, Johnson and Rose",502
+428,Martinez-Ortiz,178
+429,"Flynn, Marshall and Sellers",693
+430,"Flynn, Marshall and Sellers",864
+431,"Valentine, Johnson and Rose",264
+432,"Flynn, Marshall and Sellers",142
+433,"Flynn, Marshall and Sellers",487
+434,"Valentine, Johnson and Rose",924
+435,"Valentine, Johnson and Rose",616
+436,Martinez-Ortiz,483
+437,"Flynn, Marshall and Sellers",976
+438,Estrada LLC,205
+439,Estrada LLC,680
+440,"Flynn, Marshall and Sellers",150
+441,"Valentine, Johnson and Rose",517
+442,"Flynn, Marshall and Sellers",286
+443,"Valentine, Johnson and Rose",392
+444,Estrada LLC,719
+445,Martinez-Ortiz,845
+446,"Flynn, Marshall and Sellers",663
+447,"Valentine, Johnson and Rose",326
+448,"Flynn, Marshall and Sellers",242
+449,Estrada LLC,660
+450,Estrada LLC,490
+451,"Valentine, Johnson and Rose",214
+452,Martinez-Ortiz,524
+453,"Flynn, Marshall and Sellers",139
+454,Martinez-Ortiz,336
+455,"Valentine, Johnson and Rose",433
+456,Estrada LLC,746
+457,Martinez-Ortiz,216
+458,"Valentine, Johnson and Rose",156
+459,Martinez-Ortiz,313
+460,Estrada LLC,543
+461,"Flynn, Marshall and Sellers",522
+462,Estrada LLC,283
+463,"Valentine, Johnson and Rose",124
+464,Estrada LLC,536
+465,Estrada LLC,210
+466,"Valentine, Johnson and Rose",868
+467,"Valentine, Johnson and Rose",642
+468,Martinez-Ortiz,669
+469,Estrada LLC,902
+470,"Valentine, Johnson and Rose",697
+471,Martinez-Ortiz,597
+472,"Valentine, Johnson and Rose",754
+473,Martinez-Ortiz,441
+474,"Flynn, Marshall and Sellers",145
+475,Estrada LLC,219
+476,Martinez-Ortiz,862
+477,"Valentine, Johnson and Rose",967
+478,Martinez-Ortiz,782
+479,Martinez-Ortiz,811
+480,"Valentine, Johnson and Rose",984
+481,"Flynn, Marshall and Sellers",970
+482,Estrada LLC,214
+483,"Flynn, Marshall and Sellers",867
+484,Estrada LLC,262
+485,Estrada LLC,809
+486,"Flynn, Marshall and Sellers",128
+487,"Valentine, Johnson and Rose",687
+488,"Flynn, Marshall and Sellers",881
+489,Martinez-Ortiz,210
+490,"Valentine, Johnson and Rose",311
+491,Martinez-Ortiz,131
+492,Martinez-Ortiz,389
+493,"Valentine, Johnson and Rose",234
+494,"Flynn, Marshall and Sellers",669
+495,Martinez-Ortiz,846
+496,Martinez-Ortiz,306
+497,"Valentine, Johnson and Rose",541
+498,Martinez-Ortiz,935

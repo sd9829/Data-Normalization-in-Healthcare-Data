@@ -1,0 +1,545 @@
+insurance_id,patient_id,insurance_payer_name,insurance_policy_number,insurance_group_number,insurance_plan_type
+f45ed8c5,07a81949,Ball Inc,71ca0adc-cfc,94ca0821,Medicare
+737dfbed,c7e1e3d6,Ball Inc,24c1e193-c35,e509c439,Medicare
+6078c440,a6674ffd,Ball Inc,ebfaf0ea-887,1b8442d3,Medicare
+5a635791,c1bf034a,"Diaz, Thomas and Horne",747efa1f-950,e28bc6e3,PPO
+b119fad8,77cb10c1,Ball Inc,d88c1552-d5e,7b262b69,Medicaid
+660ba5a8,8454e82b,Clark Group,2faa454d-819,38db1e13,PPO
+a970adfd,be3ba1d6,Ball Inc,6353a7bc-d1f,8ff71e91,PPO
+bc4ffeaa,675d0cf1,Ball Inc,d41309a2-7fb,eab48e84,HMO
+00f14a51,130fdf75,"Diaz, Thomas and Horne",02d2c5f0-211,7ede4776,Medicaid
+b2407bd5,0122bc9a,Lang-Miller,b7fd13b6-520,be55a2bf,HMO
+526d68b9,2aaec23b,Clark Group,5b41ac1c-67a,e1e62468,HMO
+93265e0c,d384e660,Ball Inc,b674dd77-dd6,ea6aac55,HMO
+c29722f5,54ab29bb,Lang-Miller,3a43b382-78d,55e9aa70,HMO
+e5cce82a,0939f31b,Clark Group,237290a1-993,38775d6e,Medicaid
+8cffca7e,c2730a9e,Ball Inc,f90e316f-b23,5e398b06,HMO
+38fd71fb,116faf89,"Diaz, Thomas and Horne",5d6dffad-a4a,5d97f9ee,Medicare
+238e5cb0,9e92d0c0,Parker-Myers,5198d4ae-3b3,17e74560,Medicare
+e30b504e,64a0b481,Ball Inc,fc5181c5-9bd,acf97cd3,HMO
+080460ce,b3e473d7,Lang-Miller,8484b2f1-2f3,13f1b919,Medicare
+f3e971b3,c608f3b4,Parker-Myers,edf80394-761,d12b77f1,PPO
+26f770cb,db75a1a7,"Diaz, Thomas and Horne",e1a7b932-7b3,eb7798ec,PPO
+8b2ea3a7,3907b0b1,Clark Group,cd2751c1-2bf,8f589bdf,PPO
+6998771d,e035362f,Parker-Myers,4fef789e-b93,b77b7d43,HMO
+cbd0ed3c,67508adc,Lang-Miller,475a7ba5-fcd,de648bb6,Medicare
+fd216161,b688a8aa,Lang-Miller,07c03a9b-5d8,c0a4f294,HMO
+a637b77c,19a039c6,"Diaz, Thomas and Horne",ef817594-c75,f77bd3c8,HMO
+b0e7cb5d,010f645c,Ball Inc,05ee1bab-0d1,847a2585,Medicare
+adb7ce64,8e42c0f1,"Diaz, Thomas and Horne",841295e4-03f,c73f41e8,PPO
+b059b4a3,d13d7b6b,Parker-Myers,b9caf66f-1f8,a3fae150,HMO
+51a87def,b411c014,Parker-Myers,7862b348-685,feb04c6e,HMO
+f98374b4,453dfa61,Parker-Myers,e6715fc1-446,ce69897b,Medicaid
+7964f16b,6b3d1325,Ball Inc,2c32536a-dc6,5d8b6e3d,PPO
+f88edca6,b98493e3,Ball Inc,621d581c-810,aa6020b9,PPO
+27aa8c93,cc24d96a,Ball Inc,be79f557-b3f,eaf48d3b,PPO
+8fd23c33,92b61170,"Diaz, Thomas and Horne",266e00f0-f3b,17829a18,HMO
+d526bcb1,f81a5861,Parker-Myers,ab203858-17f,a613ab4f,HMO
+7ba3609c,bbb560ec,Parker-Myers,29c16a80-5f0,abf16fa2,Medicare
+f56ff34d,cfc787ce,Clark Group,426086b8-3f1,36351b21,Medicare
+3b6b6ee8,b35825d7,"Diaz, Thomas and Horne",10c24dbb-c78,d32a5a5e,HMO
+ff276009,2da58eb7,"Diaz, Thomas and Horne",a66b6865-2fb,ec752e51,HMO
+77941b73,e2d5bafa,Lang-Miller,bef5b37f-ba5,d473e568,Medicare
+b59f8ae2,ccd1756b,Clark Group,765e154b-acf,a9c12e00,Medicare
+0ea76d05,63d5231b,"Diaz, Thomas and Horne",da7cb991-c11,1def2c5e,HMO
+c4b34ab3,7fba3e41,Clark Group,4611fa1b-477,067662b9,Medicaid
+38496505,51078fef,Parker-Myers,57a275a6-0af,a1914e42,Medicaid
+97af5275,7ec6fd57,Ball Inc,7f4a9b1e-6e3,3d33b05e,Medicare
+3d6bb2dc,688f5da4,"Diaz, Thomas and Horne",9af1d749-5f0,cb9da9e1,Medicaid
+9bc3719c,553a81f6,"Diaz, Thomas and Horne",3872dbf2-bbb,20bc58db,PPO
+1da08e92,546a7ad6,Ball Inc,88d5bccf-da6,4da474b7,Medicare
+831696a8,914552fb,Parker-Myers,927c75e7-974,ee17f890,PPO
+1c3f7183,de9bf70f,Clark Group,b46caa3c-6cc,063317a1,HMO
+ad038fde,c60925f8,Lang-Miller,968d3ecc-6ab,0ac32da2,PPO
+92f8feca,620f704d,Parker-Myers,0a9345bd-fda,e4ee8083,HMO
+e6f0562e,f84d3321,Parker-Myers,fd7c4deb-aa3,7ffdb2c5,Medicare
+c3eb653a,9fd94cd1,"Diaz, Thomas and Horne",ea92e558-bd6,a72f6067,Medicaid
+3871bfeb,265bc966,Lang-Miller,32e49485-5a4,e818995d,HMO
+2ac7f90c,247bdcec,Parker-Myers,a78a8a01-9eb,220e5f2c,Medicaid
+da802b57,969110e6,Ball Inc,725cda7a-c18,b850254c,HMO
+b75ada09,7d40593a,Ball Inc,ca1ebf01-50a,f41abfd5,Medicare
+425b0a68,ce819c74,Ball Inc,ce201438-341,bba8aa0b,PPO
+1c63e7d7,ead8252b,Lang-Miller,c9a3b32c-f8e,692f52f9,Medicare
+57023a99,0be07ebb,Clark Group,1d692ce5-92e,66af4c47,HMO
+31b1c9e1,1428c638,Clark Group,9762cc6a-d86,8e44794d,Medicaid
+cb95d73e,2bd661b5,"Diaz, Thomas and Horne",966aa937-b8b,59238fbe,HMO
+a26dc093,73b1c884,Lang-Miller,987a28f5-3c1,1466cf3a,HMO
+398e8636,5c7e6a62,Parker-Myers,9fe85f38-155,c7f705cf,Medicaid
+f6162db6,7fae075f,Parker-Myers,d1580641-165,0fef30da,PPO
+9cc982d5,fcc755f3,Lang-Miller,2c35b78f-06f,831bc254,PPO
+f8e675f3,fb51a9c7,Parker-Myers,2096cf84-360,6894ff61,PPO
+7a4093dd,ca31e064,Clark Group,5699cad2-b95,e6f83d85,HMO
+327d8a6b,9a2f7b7f,"Diaz, Thomas and Horne",3a4ad2b6-684,a0b87f3b,Medicare
+43863bfa,e29b92a1,Parker-Myers,362a77da-13a,1ed1cc54,PPO
+692de395,73a49156,Parker-Myers,0d76c29f-dfa,a343579d,Medicare
+e51506ec,cf275278,Ball Inc,ddb6a83c-123,fd23219f,HMO
+bd705778,1813f1e7,Lang-Miller,fe4fd422-b1b,08518e45,Medicare
+6232d988,792908dc,Parker-Myers,3cc436d1-a97,6a2d26b6,Medicare
+3a686181,d6d790a3,Clark Group,750dee6e-06b,fdd20842,PPO
+e5971c1b,6c2a6d59,Parker-Myers,41322730-79f,f18535f3,Medicare
+202ef766,68664075,Parker-Myers,1c134217-d45,8c1442aa,Medicare
+508b1bc1,d14d2b6f,Lang-Miller,c2e8f7c7-983,e416e9a8,PPO
+af42e623,beb98acc,Ball Inc,1ce652b2-33e,9694207f,HMO
+9af56997,0ee7d9b8,"Diaz, Thomas and Horne",d1fa14c0-cac,889a967e,Medicaid
+5e34e7ff,ac176df5,Clark Group,f5c51206-2c3,8c39678d,HMO
+547cbe44,13b80cb3,Lang-Miller,4f7d5555-3c0,e722985d,Medicare
+2fe329a6,f3f7945f,Lang-Miller,1b3d1987-75b,cb15faef,HMO
+04e06623,466b788f,Parker-Myers,8479edc8-ef9,91819eee,HMO
+a978e388,ca0a9295,Parker-Myers,8e6e4e73-20e,08d4b36a,HMO
+0f024acd,ad268894,Parker-Myers,68e606da-918,1d1eb1a2,PPO
+d286f150,09dfd7fe,Lang-Miller,ce30261b-d21,871ee5d0,Medicare
+f19f2f87,604e354a,Lang-Miller,6caf5a26-3ed,95f26c9f,Medicaid
+2e2a8221,cc5349f0,Lang-Miller,cbed6803-c8d,2d2f97ea,PPO
+8281c49b,21362871,Lang-Miller,cdecdc98-465,c69aec9e,Medicaid
+cc49ab50,6020b963,"Diaz, Thomas and Horne",6076bd9f-e0e,009889ee,HMO
+d9f080b1,12cefe64,Lang-Miller,1651f80a-532,a64aae15,Medicare
+505cc851,cd22ca2f,Lang-Miller,1a6517dc-9c3,10198ae7,Medicaid
+b01ddf02,2b508bf2,Clark Group,ebb895b0-bc9,e1de403d,HMO
+c96be696,6ded84ee,Ball Inc,2d34b75c-a97,72330657,HMO
+c1c0cfbc,a6b1459d,"Diaz, Thomas and Horne",81b51a93-a12,76cc9017,PPO
+dd3f596b,6acda3f7,Ball Inc,97c6201e-913,0fe9b489,HMO
+4e463670,619f0cca,"Diaz, Thomas and Horne",57b6a43b-8b5,4305eb24,Medicaid
+8d63abf6,08d947cd,Clark Group,d3cc70e7-138,f221eada,Medicare
+3e00cbe5,e1a98a2f,Clark Group,e25f5139-7ba,75ad772b,HMO
+fdb19d33,238ec317,Ball Inc,931dd911-4e3,d075e287,Medicaid
+e069916f,3b5becdc,Clark Group,6b6f151e-09a,8b4ba151,Medicaid
+08e75695,a2fa512b,Clark Group,93f12074-34a,9fcfc2b8,PPO
+b7f069e4,ff493c04,Ball Inc,4f500536-69b,c47af3f1,PPO
+822d3508,48f850c3,Parker-Myers,2679c0a6-56e,bc4e3aea,HMO
+2082c239,6f0d14ac,Ball Inc,114e41a2-043,47358843,HMO
+5bb8eb53,42e08692,Ball Inc,5b0e9f82-1fa,d096f8d1,HMO
+ab9c4c21,1f9d5133,Lang-Miller,23ba3d03-98b,fee585f9,PPO
+db218226,09664ffa,Parker-Myers,d5b6b7a5-bf9,eace3429,Medicaid
+76a8019d,c0e29412,Ball Inc,03042b98-fcc,ad6a454e,Medicare
+1d0ccd89,2cc8ba9e,"Diaz, Thomas and Horne",9a198797-8f7,54888b1d,PPO
+12127f5a,a845dca1,Clark Group,c69e26a5-88a,f1e754ca,Medicare
+2df5f338,e67a1bb0,Lang-Miller,7b3c24aa-e2b,3ac6670f,PPO
+127f5253,531f5c83,Parker-Myers,639e88a3-76b,b74d5524,PPO
+92837880,6e4fba34,Parker-Myers,c8092a1c-fba,bc308d9c,Medicare
+d324110e,7ddc328b,"Diaz, Thomas and Horne",40b53d10-095,73c5067e,Medicaid
+756f4f68,0d4bbb3f,"Diaz, Thomas and Horne",2b9655ab-56a,ddb89c03,Medicaid
+881db9f2,6e87a130,Parker-Myers,3490746d-020,2d2d25e1,Medicare
+203230d6,ab268ac1,Ball Inc,4d868fcf-cab,973045e9,PPO
+93bbc7fc,dccaba4d,Parker-Myers,edc4b88c-dd7,b8a49e00,PPO
+3f9682fb,2802a905,"Diaz, Thomas and Horne",0e933215-eee,c11c9afb,Medicaid
+46894640,c985e6ca,Ball Inc,222288f6-82d,db80863c,Medicaid
+a9064385,761aa3fb,Parker-Myers,ed977e1e-a57,c95357f4,Medicare
+d80829e7,d3cce6fa,Lang-Miller,4dd72cdc-2bf,0e0c016a,HMO
+55fca51e,308dcb83,Lang-Miller,6c2ddbdf-95c,c60c5afc,Medicare
+370538a7,ba4716ad,Lang-Miller,58abf0ae-7b0,977f9f2c,Medicare
+2dd7aa03,1d2c34e7,Ball Inc,479cb314-39b,302afb4a,Medicaid
+d373aa0c,3ee9e318,"Diaz, Thomas and Horne",954511d5-0df,3d06ae5c,PPO
+67803788,ed6d8791,Clark Group,f4f0455e-437,1173b5f4,PPO
+18dd583f,eac24766,"Diaz, Thomas and Horne",51c93e84-1bf,bd346145,PPO
+9efec51c,ea2b2bc0,Clark Group,bee0b211-c92,4f3f97da,Medicare
+701f1274,fbb7fa9a,"Diaz, Thomas and Horne",5fcf1fbc-9dc,f4b205d0,HMO
+4ccebdc0,e71b3291,"Diaz, Thomas and Horne",53e16a6c-d38,4190c8db,HMO
+522faa34,e13cf1f9,Parker-Myers,dab58bae-c30,f1f3e68a,Medicare
+2ff2a080,99d40e7c,Ball Inc,4dec497d-6ee,eff2d784,Medicaid
+0504ff36,ec7e0b3a,"Diaz, Thomas and Horne",e0fd2a38-f76,ff73b561,PPO
+861e1e1e,17eb2f89,Parker-Myers,92085cd6-9e8,2e5b5a47,Medicare
+8203deac,5b8cb039,Ball Inc,fe8055a8-5fa,28c40abb,PPO
+44b982ce,219a8258,Clark Group,3d836815-f93,30f6e9ec,PPO
+91357422,f1a0eee3,Ball Inc,849a1abe-6f9,2b74e8be,Medicare
+3b454579,cb791de4,Clark Group,2c0d075f-339,d95e4eaf,Medicaid
+107a3bea,7957c8bf,"Diaz, Thomas and Horne",c68c1490-21e,4a23a1c7,PPO
+01034d5d,97b47ec5,"Diaz, Thomas and Horne",6dc12137-8cb,35f7631c,Medicaid
+e26a82d3,96e77379,Ball Inc,4ca741fb-cf7,7223ba7a,Medicare
+23365a31,80865d73,Clark Group,75b496a3-ecf,7e3c5b88,PPO
+ba795ddc,ebc0e320,Parker-Myers,be0e9d45-256,085c7141,HMO
+a98ac010,818cf310,Clark Group,6d02b947-0cb,1b544263,Medicare
+b108f32e,675a935b,Clark Group,253a8323-df4,ce4bba5b,Medicare
+517f854e,7386ae19,"Diaz, Thomas and Horne",d28862d4-fae,d03cd091,Medicare
+0db6dd7a,3a766ced,Parker-Myers,a9be1513-806,ea36c5de,Medicare
+f1c29487,ad652c34,Clark Group,f383a31f-ba9,768a19ee,Medicaid
+73323f25,c5844482,Ball Inc,e9d0d476-60a,d2028d7b,HMO
+dea42989,c9bf199d,Parker-Myers,b435aaac-8e6,f39e96c7,Medicare
+333a5103,54e39c85,"Diaz, Thomas and Horne",baf34596-79f,0af3fc29,HMO
+83e4b198,814bbdaa,Ball Inc,7d781bed-77a,cf74f143,Medicaid
+0fef5961,d5c8a3cd,"Diaz, Thomas and Horne",f0c1363d-a6a,03c44493,PPO
+b6d271f7,a9ce17a7,Ball Inc,6ceb42d0-0f8,8a87f3a2,Medicaid
+88c1d134,28ce08b0,"Diaz, Thomas and Horne",f32e7f7b-592,bbab8ecd,Medicare
+fc53461f,a4244977,Parker-Myers,e4104369-07e,c87bbc87,HMO
+a9bf2e7c,27cbe185,Ball Inc,9ec407f4-8d3,a761133d,Medicaid
+4c0db556,638d8923,"Diaz, Thomas and Horne",e6726b89-839,d3713a71,Medicaid
+0f89f1ae,97ce34ef,Ball Inc,747542d0-980,e88d2aea,Medicare
+d870924f,c81020e0,Clark Group,75ec779d-514,21140f89,Medicare
+63216b1e,7fd4dc00,"Diaz, Thomas and Horne",4f70f78b-7e3,77a74e1c,Medicaid
+0f08d936,b50f23d1,Clark Group,43c6d0b2-85f,af7a51e6,Medicare
+99a935d3,8902b7a6,Clark Group,5c6d4b55-525,442dbdff,Medicare
+317ac3e4,b67acd11,Ball Inc,4349e54b-8ca,11eda6a8,Medicaid
+0ec55cc7,9d3a163f,Ball Inc,51224b97-8dc,083bf77b,HMO
+c7ec0511,68d49530,Clark Group,e054809c-c0d,2c19be70,Medicare
+b2151fb0,73fc665e,Ball Inc,b6285ef2-5b4,e8ed293d,Medicare
+d86256a4,02d676d9,Lang-Miller,c1863cc6-3a8,0e1fe025,Medicare
+34d8533a,d75f5ff5,Lang-Miller,7453268f-fbf,cee6b2f1,PPO
+47fc0143,db328ef0,Parker-Myers,1bef5be2-5e2,0af710c1,Medicaid
+a7aae792,b37c3497,"Diaz, Thomas and Horne",acec873d-a26,56435c0a,Medicaid
+11e09c9f,fb2cc1c6,"Diaz, Thomas and Horne",666b00fa-eb3,126f3b57,Medicaid
+a6b60d7b,b83b41a0,"Diaz, Thomas and Horne",7d5caeeb-3cb,ef3cb74b,PPO
+286a8073,0f40965a,Parker-Myers,b43b8c46-d93,07bbcefa,Medicare
+9452c9f0,ebc38755,Lang-Miller,eecd668f-791,3c35727a,PPO
+1dd25134,cfc8f7cb,Parker-Myers,4f3d9c86-703,9f088fb5,Medicare
+12cf87a5,74501825,Parker-Myers,e875928e-4eb,c93fd344,PPO
+7e55ef1e,9f765053,Lang-Miller,e838039c-1d2,cbb4c901,Medicare
+ebf80c87,5b687401,"Diaz, Thomas and Horne",e5dbfff7-072,4b3a39fa,Medicare
+759473ba,9528215e,Ball Inc,dd8cfcfa-007,b22bc430,Medicaid
+1be30eb3,2e196d13,Clark Group,30341725-0e5,2ffaa525,Medicaid
+19252cad,388a8106,"Diaz, Thomas and Horne",7502a43b-061,2fb5c837,Medicare
+c29e3d39,b0928b74,Lang-Miller,5fdf7a4b-82a,87e498a8,Medicaid
+e648ff5f,20879d26,"Diaz, Thomas and Horne",c1915703-998,63dadbfa,HMO
+34456078,baf8d13f,Clark Group,33e936cc-193,1ffe6548,Medicaid
+566c3f96,0eeb73fc,Ball Inc,3ed64354-378,35f19c15,HMO
+21e0d963,dcb560a3,Lang-Miller,325221be-1f2,4c2d626a,HMO
+6d8604ce,b08e3fe2,Clark Group,c5b794d7-d3c,234be39e,PPO
+2698de36,88172273,Lang-Miller,d1b56665-9d8,e703e00d,Medicaid
+1a6ea9e7,1f1455aa,Ball Inc,6a38aa96-bec,10dc428d,Medicaid
+2317ad16,27d842be,Lang-Miller,da2bf5b1-89d,e35f4cb2,HMO
+ed0f6062,1e08cf6c,"Diaz, Thomas and Horne",18f701eb-f69,24c09913,PPO
+8462a706,c16f3638,Clark Group,74c78c04-e10,6b771f8b,HMO
+3fff1a89,a601fd1f,"Diaz, Thomas and Horne",5ecddc3b-40a,dddf18d2,PPO
+97f7babe,055fe042,Ball Inc,f4f72afa-fd6,ba5d9046,PPO
+cebc6477,5053fe09,"Diaz, Thomas and Horne",8f250b10-703,097733fa,PPO
+c2dbd068,6728fdbd,Clark Group,9adcc8a4-5ab,893e9eee,HMO
+4ace0bdf,dff8d061,Parker-Myers,7b6f6f8f-d1d,66d77c94,HMO
+fb5b9e8d,1dddceda,Clark Group,ee2ad0fd-9c1,f7d9052b,Medicaid
+ba52590e,41f73bb4,Parker-Myers,68e4b5e1-e09,f36e75a7,Medicaid
+d3fe70b1,918fa187,Parker-Myers,d389b5ad-2ba,fc679179,Medicaid
+b2816885,f1148264,Parker-Myers,dd1cb8be-38e,47850b91,Medicaid
+bf263fbe,44f26c66,"Diaz, Thomas and Horne",d3dfc46f-ecc,ab17a436,Medicare
+2934d35a,6188acc8,Lang-Miller,ac83095a-a24,181f1439,HMO
+e2654b11,6fc4094a,"Diaz, Thomas and Horne",2ce4d172-2b8,dafaa20a,Medicare
+d2e1738e,def68cbb,Lang-Miller,ea3980c7-023,94776ba3,Medicare
+02133d25,a79b551d,Lang-Miller,1747f08d-cc4,9fb69365,PPO
+b0fe4a71,fe6a9695,Clark Group,656eb588-dbb,5be66ff3,PPO
+2a90b8e1,151f37ea,Lang-Miller,fb1a74e9-fdf,5ba900f2,PPO
+a1f6fee4,2129723c,Parker-Myers,15343370-2fd,a10c0c28,HMO
+c952d296,b59d9b4e,"Diaz, Thomas and Horne",a7499f77-5b9,908c4fbb,PPO
+03454def,c6a413dc,Parker-Myers,3e14037a-686,e310a4bf,Medicaid
+e0fedfcc,d1ea1bc3,Clark Group,2c44802c-57c,488975c3,Medicaid
+76d1d2e8,3082ec45,Lang-Miller,cdd37a91-f9d,7c06524a,PPO
+01aca4ea,cbce0a22,Lang-Miller,393def31-be3,e764dfb7,PPO
+3db5f571,8bb8ed0e,Clark Group,208c4147-5fc,b785e605,Medicaid
+2e3e746e,dcb94fbb,Parker-Myers,4e78a754-f3c,3e5eee9c,PPO
+9148a676,8ac5daf9,Ball Inc,cad119b3-10a,9c4494f9,Medicare
+7db14810,72a6dfe6,Clark Group,f61086b4-abe,fec4ad2a,Medicare
+ea4dff1c,f70b5cce,"Diaz, Thomas and Horne",8c6a4184-4ed,4c0d86d5,Medicare
+947018b5,180da0c1,Clark Group,3ed96776-f9d,294c7aac,PPO
+a5d24719,6f56d99a,"Diaz, Thomas and Horne",fc019f7a-a13,3ef9ea01,HMO
+8454384e,679c1107,Clark Group,a1c2e850-c1d,b1685978,Medicare
+2b2e7607,74b423ad,Parker-Myers,953f4f93-d5e,6355a98f,Medicare
+d9abc2c3,27e6f2c2,Parker-Myers,5e963227-b4d,760d157e,HMO
+17fee773,d5c81e6a,Lang-Miller,f92d0040-cd9,d88a600d,HMO
+f6dc9325,5f0f3ef8,Lang-Miller,fd9259b1-443,15c476fa,Medicare
+0f70a09d,0d0c6684,Parker-Myers,e25e8a32-430,ec62c980,Medicare
+20a2e32c,8828a797,Ball Inc,a683c810-a4a,6e7ae6e8,PPO
+bbe48fac,8496306b,Ball Inc,afc49d74-6d6,c6aa967e,PPO
+5e7e9bdb,d618ebec,Parker-Myers,a2ac5b27-2f0,90b8207f,Medicare
+6bcae465,045760f0,Clark Group,0966dd5f-c0a,b52ddfd2,PPO
+3cf45f70,cf05482f,Lang-Miller,dc9abb2e-292,60f8255f,HMO
+d4f6a395,40e1b193,"Diaz, Thomas and Horne",ae666218-a8b,ff957a1d,HMO
+590cf1cc,c49e7b15,"Diaz, Thomas and Horne",6c26677b-06d,6763fe86,HMO
+9dc8f904,59a18d12,Lang-Miller,00f3aace-c03,737863e5,Medicare
+9310c486,55e3b5d9,Clark Group,f1fe4874-32a,433013b5,PPO
+39b833c4,47ea06c9,"Diaz, Thomas and Horne",1f592c1f-845,5500a7f5,Medicare
+f8eddb74,738bab47,Parker-Myers,55347225-f56,ff1ed78c,PPO
+fef23473,2ff6af52,Clark Group,b0daa0bc-a96,c1ff9bf3,Medicare
+b484bbbb,d331386c,Ball Inc,da80ed53-cb6,b03863b6,PPO
+7fe164eb,f301a008,Clark Group,0eca6a29-958,2fc7e19c,HMO
+675d8c58,c9b32c26,Ball Inc,15e61017-965,643dd40a,Medicare
+be2e8fe6,83ed1207,Clark Group,0a730720-51f,e16f2146,Medicaid
+497cb4d0,cc675155,Ball Inc,5dde773b-8ef,7589c7bb,PPO
+8031c11f,bb6ea9d6,Lang-Miller,640717df-f33,de1555b7,Medicare
+8c3b6e0a,dbf83401,Ball Inc,36db1be3-888,36a5bd14,Medicare
+5c2e9b0f,fba83678,Ball Inc,95e4b772-e08,c8e2df09,HMO
+7ce50482,244680e8,Lang-Miller,afa7c7bd-82d,8279ab53,PPO
+0f353cd5,e29d2d89,Clark Group,b28452da-745,66c5037b,Medicaid
+c52ef02a,344c5aa9,"Diaz, Thomas and Horne",a519f3c3-f7e,16e47f6c,PPO
+d3f72cb6,781f8d53,Clark Group,535b42c0-25b,1896490f,HMO
+f0f882a0,358018ed,"Diaz, Thomas and Horne",7f306556-1c0,0ea0fd8d,HMO
+1eee4401,faaa1607,Clark Group,51b393c3-a86,5c8068a2,PPO
+ef6b56b5,d3d24637,"Diaz, Thomas and Horne",a4f48517-d21,fe0dcb14,Medicaid
+6ed165ff,13b2c640,Clark Group,a8e1c50c-36e,3cb21589,HMO
+f4e4a8b9,96218737,Clark Group,898fbf7e-445,dc0dce26,HMO
+22b30572,2280f0f4,"Diaz, Thomas and Horne",79ee5c56-1a3,e22ad800,Medicare
+fd5423d4,cb1f9251,Parker-Myers,d1ff1fcd-8f8,b96936e0,Medicaid
+273d6679,1acf664a,Ball Inc,8e8f7622-723,c8255ba0,Medicare
+241f5666,4be33082,Lang-Miller,b6c26bf6-116,39abab87,PPO
+d1448d2c,a97269bc,Clark Group,170a7677-fd7,1addd2cd,Medicare
+341b6b28,6f5eb6cd,Parker-Myers,269a8fbe-149,4045502a,PPO
+39d36286,ee3d1455,Lang-Miller,cf46b4a4-4b5,54f0ec86,PPO
+fc00935b,5e0db1ab,Lang-Miller,0669611a-6d9,edd5e884,HMO
+515ff65d,f472a234,Clark Group,971059cc-416,2a84095a,Medicaid
+c02ad159,e3927df6,Ball Inc,a8ad1be1-729,7679d35a,HMO
+2bb87549,346921cd,Parker-Myers,ab84842a-e02,0f8023cb,Medicare
+c3210433,656ee41d,Clark Group,77909e02-5d4,139d8f68,HMO
+0fd108e7,0f6eb7c9,Lang-Miller,48056aa7-a7d,bcde22db,HMO
+d9401b58,6c563cdc,Lang-Miller,6c0016e4-30d,c7c02e59,PPO
+aa55a732,7695614b,Lang-Miller,9e2b515b-a81,2814de76,Medicaid
+60712249,939b52a6,Clark Group,c24a6227-2d4,ac16cc29,HMO
+29e8bcb5,be2f8ee4,"Diaz, Thomas and Horne",30dc61a3-730,0c75777f,Medicare
+491e066a,d3d21d88,"Diaz, Thomas and Horne",94d84a19-a2d,fb95f5da,HMO
+47047846,79875fd0,Parker-Myers,da9d18c0-126,d3d9e7cd,PPO
+ae9aa1ac,619b51cb,"Diaz, Thomas and Horne",45b34b1e-e3b,45ae6a39,Medicaid
+6e67cb25,de6d3d59,"Diaz, Thomas and Horne",8f41e7bb-bdc,e3f81fc2,Medicare
+6769cbeb,4e27937d,Lang-Miller,c32c93c9-cb7,37f0c6e1,Medicaid
+ae074131,7be92ccd,Lang-Miller,16bcdc39-486,04f2052f,PPO
+3e3c60fc,9e2a66bb,Clark Group,b6eff4b4-9c0,127234f8,Medicare
+b682208d,8d83d6b9,"Diaz, Thomas and Horne",ee65ab60-ee1,25ecda5f,PPO
+076b79d1,6219d209,Clark Group,02ba9586-adc,48fc7201,Medicare
+5b9b4723,3c5c8b23,Lang-Miller,068d128d-5fb,403bfe41,Medicare
+6af22d56,dd5063be,Ball Inc,cc470985-22a,30a6e8ba,PPO
+c5e70efb,12181450,"Diaz, Thomas and Horne",fe0727dd-03e,b4f742b3,Medicare
+f83f70f6,fae8df36,Parker-Myers,742b88b4-2d2,9a6d9f23,Medicare
+03db8141,8a3f7f19,Lang-Miller,d501048c-147,9782f658,Medicare
+fd4cd345,819c4db3,Parker-Myers,bc2b8e0b-e57,25835018,Medicare
+48a54d52,dd34d6c4,Lang-Miller,df98c6d7-9e9,663a909f,PPO
+eba22c8f,3d591f3b,Lang-Miller,40c7351a-dfb,500c6a71,Medicare
+9db882c4,04d0a1ff,"Diaz, Thomas and Horne",3d47a7f8-73f,b516e148,HMO
+c601ccea,6f539825,Clark Group,c8bfa5db-710,08f239ce,HMO
+cf2b65f3,442f762a,"Diaz, Thomas and Horne",51fb33ac-d74,000203f7,HMO
+7d04223d,74baa725,Parker-Myers,6db8e186-732,dee20832,PPO
+15dab52c,869dbe8c,Parker-Myers,c7689753-766,72498532,HMO
+4c9762a9,c51129f6,Lang-Miller,eb100b8d-650,40e5cada,Medicaid
+da7eee54,15280b62,Ball Inc,abd5e278-eb7,f3284fc8,PPO
+2ced9a79,f31b46bf,Ball Inc,c1f0b3e6-48f,022502eb,PPO
+c55ed4fc,af27f4d7,Ball Inc,ad19c637-3c3,2d1ada65,PPO
+5e66ade2,ee5f1c60,Clark Group,ff1014ec-201,752354ab,Medicaid
+190703f6,84aa7a54,Ball Inc,0b0556c4-8bb,066bfa21,PPO
+f3d3658a,eafd805a,Ball Inc,b4751458-5f0,0b0da2b7,PPO
+c23f3990,853703bd,Parker-Myers,c36684f8-c31,31d02856,PPO
+15c3dd4a,4c2ce802,"Diaz, Thomas and Horne",db02a921-282,2f4b8e8a,Medicare
+1096df9b,9198b126,"Diaz, Thomas and Horne",964d4d95-11e,48268945,Medicaid
+f66eb333,6c6f7f89,Clark Group,e61e1406-26b,28efde74,Medicare
+2c29cebd,826440b0,Clark Group,dd5c7264-04b,a6153008,HMO
+22ae0ebe,35c69cd6,Parker-Myers,751ccb78-bf2,2cc68d9d,HMO
+1882a9dc,a164f3de,Clark Group,95ffff9b-5f5,82a80544,Medicare
+6b13d3fe,399c9c63,Clark Group,8d4b736c-95e,4a459928,Medicare
+1a87d2c5,4971c051,Clark Group,3788dd7b-cc7,fb419e4e,Medicare
+a8bbdd47,ecbfeee7,"Diaz, Thomas and Horne",1132bdda-806,4c9a7a02,Medicaid
+7e675e1a,5395cb8a,"Diaz, Thomas and Horne",a5bd9d5f-9b5,c0e262fb,Medicare
+cc7c5af1,58add7cf,Lang-Miller,b8368f57-23a,b5925984,PPO
+1d7a9f02,73d23692,Parker-Myers,365505be-2ed,0a3edad6,HMO
+de834bca,d73f1083,Lang-Miller,02649381-13f,7e20f287,Medicare
+0eaafb64,a58141c8,Clark Group,2642c434-c38,cd4616c1,Medicaid
+50fc9667,f68dec71,Parker-Myers,0398ee8d-ff7,bbc5e377,Medicare
+41c4b7f0,8e21790d,Clark Group,248fcc86-a4a,301e3c48,Medicaid
+314c32da,d4707f47,"Diaz, Thomas and Horne",bce873c2-27f,ea605480,PPO
+c6dee16d,b621e28b,Ball Inc,16d970cc-410,260144c1,PPO
+253b0ba6,5f489727,Parker-Myers,8e1b214b-bb6,a3d2e364,Medicare
+86c9471d,e3936ea1,Ball Inc,facd667e-0c8,02bde951,PPO
+f9c83867,feff2b2d,"Diaz, Thomas and Horne",b8f40b69-4cb,3f2dfe78,Medicare
+1337a7c4,c7d3670e,Ball Inc,6aab919b-294,279100bb,Medicare
+79745c48,0bdeb886,"Diaz, Thomas and Horne",1527393d-a35,695275ec,PPO
+976a1d2f,cce3fef9,Clark Group,c925daea-7f4,4f568bd5,Medicaid
+71673032,dd38851f,Clark Group,660cb6c2-faa,d11a9900,HMO
+57c82d0e,0fbb8a02,Lang-Miller,1773b9d5-f42,8f1dccdf,Medicaid
+e3369364,5b382de1,Parker-Myers,8df90328-332,4e1373eb,Medicaid
+6d44dbb9,f5d9e1af,Clark Group,979984e2-f85,69e8601e,Medicaid
+2b103075,e3b26a3f,Lang-Miller,c5329cbe-abe,99a152ad,Medicaid
+4d648913,0d2d59f5,Lang-Miller,27631b4f-12f,8b1a9ffa,HMO
+185c0b70,522e6c55,Parker-Myers,3a5aa007-fd2,24030436,HMO
+9cbbcbf6,7aa929f5,Clark Group,93b75cb6-37c,dde0d9ec,Medicare
+6e290d2a,ee074475,"Diaz, Thomas and Horne",02a8e572-3a9,58ab2c14,Medicaid
+40bd880c,ce8b0e72,Lang-Miller,4845153a-a29,58f8c16a,PPO
+2edb85ca,eccd0d8e,Parker-Myers,190f5921-274,32948d3d,HMO
+d73fdfee,cf48265e,"Diaz, Thomas and Horne",9f824349-356,0de6def3,HMO
+56b2cb19,4db3e3c4,"Diaz, Thomas and Horne",2e71c902-679,cf481d76,HMO
+905ff48b,ef0a2425,Lang-Miller,224481c3-dc4,7f5c5666,PPO
+7ceca80f,6bf2e8be,Parker-Myers,a075dd89-70c,e620263e,HMO
+80cda8ca,7be31d36,"Diaz, Thomas and Horne",932ffe64-00f,24ba6076,Medicaid
+d98f003d,95553fb0,"Diaz, Thomas and Horne",23ffb44a-f48,90cafe3a,HMO
+54b803ea,fc0c0131,Parker-Myers,f24266b9-dc9,c1fc81ff,Medicare
+1ed000f6,bd8633c2,Parker-Myers,c0ef1c13-ebe,cdc17eaf,Medicare
+77821c1c,8252d0a9,Clark Group,74fe9937-cf8,12f96cce,Medicaid
+18f31e38,1ccb9987,"Diaz, Thomas and Horne",522651aa-10a,02c26df6,PPO
+a29e15d7,2c47594c,Lang-Miller,12ee017f-c6e,86b24517,Medicaid
+da48e3df,27f7262d,Clark Group,a102b002-170,4b08680e,HMO
+9f0f89db,abad3dbf,Clark Group,a8ae6368-874,876b1bd2,HMO
+b8aea9f6,2584d416,Ball Inc,051d0d15-040,e1aa32f4,PPO
+6a792dc9,6e89e721,Ball Inc,8e6a0e1f-126,e70167eb,Medicare
+1f98f065,133b7684,Clark Group,4f1360bb-4bb,0d8f1bf2,HMO
+c7e84eb1,c6ec4081,Parker-Myers,fe11ef38-1fa,b80a79e2,PPO
+fc8b5f7b,368e5f23,Ball Inc,40b92d20-e0e,7ddddc2f,Medicare
+0ffa9f20,9bb4f6cf,Parker-Myers,207fb9cb-0a2,98abf21f,Medicaid
+1a74e695,a3efe864,Lang-Miller,4191247c-6f7,47a1aa3c,PPO
+0a5064ed,19ccea4f,Lang-Miller,459e4e4b-b01,9b33ea11,HMO
+05090d46,f437ba86,Clark Group,58916963-f4a,29ecbc8d,PPO
+cce2cd3a,0c1a57b3,"Diaz, Thomas and Horne",99e37ec1-ff0,a966c74f,HMO
+adff7ac0,4ba56e36,Lang-Miller,16068c8e-503,d0882460,Medicaid
+c9331e57,ff22e2e1,Lang-Miller,afa5c95b-231,e1424c42,HMO
+c54e198e,f108dd45,Clark Group,9a686ddf-11d,2d344be5,HMO
+ccc8be62,da744283,Ball Inc,f4ef10f0-ad6,dedf0505,Medicaid
+a46599e0,7684aaa8,Parker-Myers,96a5693e-052,1dd7c0d0,Medicaid
+088d67c8,325163e8,Lang-Miller,2e6b5ba0-405,a6508b8e,HMO
+ea7d20c6,c0dc801d,"Diaz, Thomas and Horne",34aac26c-e52,93aa9ed0,PPO
+64cb7aee,4f60a75f,"Diaz, Thomas and Horne",de397b1a-fcd,90e84f93,Medicaid
+ca67c6a9,0a5a0430,Clark Group,38d79ca2-05e,3462bf04,Medicare
+50f8d889,ae03bf77,Ball Inc,731c9610-317,87ae519f,PPO
+85a0563d,78169470,Clark Group,8d6fc480-56c,f45894e3,Medicare
+d1c0f44d,a2f28dbb,Clark Group,7846906c-042,0217015b,PPO
+e8cd616f,ec8517c8,Lang-Miller,a4f4a004-78b,4dd78836,PPO
+2f6e7d94,ecdcec8a,Clark Group,4d7840e5-f12,583de84d,Medicare
+774ebf0c,8ccd6ac3,Parker-Myers,2ff4e85d-b57,e2796721,HMO
+04487430,3da80e87,Lang-Miller,a8eed647-406,3794928e,PPO
+01dd33d5,c040cae3,"Diaz, Thomas and Horne",d63bca8e-911,acef5ef9,Medicaid
+8a18ef8c,6d852656,"Diaz, Thomas and Horne",991b49e4-e7f,81272920,PPO
+1a83a693,90493e01,Ball Inc,b8653abf-018,42c874e8,Medicare
+81610306,3e8faa79,Clark Group,0d490bb9-84b,dff31b77,PPO
+fedf8899,fbf716f0,"Diaz, Thomas and Horne",279df62f-b86,ce5cca95,Medicaid
+841201cb,5fab5714,Lang-Miller,68c6ad38-499,b2014bc6,HMO
+58f769e8,7aa2d0a5,"Diaz, Thomas and Horne",901aa983-3aa,625d0990,PPO
+90244f42,74b8b09b,Ball Inc,aa5d9adb-613,9674f671,Medicare
+2a83dae2,55a3c717,"Diaz, Thomas and Horne",5c755848-31b,6703709c,HMO
+c092a87a,f8fcfa09,"Diaz, Thomas and Horne",d06b6eb2-1e4,8aafa3be,HMO
+cabd2db4,ff34cca2,Parker-Myers,5152260e-526,d04ab905,Medicare
+0a6e7537,67235f93,"Diaz, Thomas and Horne",edc20ff0-1e9,e4c9b255,HMO
+890758cf,6c01603c,Parker-Myers,98ad44bc-0d0,356ea1f5,Medicaid
+ad0aae23,a8b5d8be,Clark Group,3f349073-44b,e94c4155,PPO
+7880a11d,da81d45a,Lang-Miller,38bdd58d-669,74136117,Medicare
+97eac561,4de1bb0f,Parker-Myers,dba32cf2-bc9,f9ef4fa9,PPO
+aca6ccb5,d9e255c1,"Diaz, Thomas and Horne",1ecf57ff-47c,4ba10362,HMO
+80428279,5e4426c9,Ball Inc,ea098cb7-168,e7d27ef8,HMO
+8baff3ea,4f3b0239,"Diaz, Thomas and Horne",6b18029b-80e,bd4f3fa7,HMO
+e6ae2ec3,0c0cc422,"Diaz, Thomas and Horne",0cb5cf95-6cb,6525bc4a,Medicaid
+85065418,3d50d424,Parker-Myers,42c67e49-e44,99113be6,PPO
+a932ecc5,1682ba05,Lang-Miller,cff778a8-593,4ee963d7,Medicaid
+48309d6f,0ba6ead2,Clark Group,5b774bbe-9f3,fb298011,Medicare
+32c247b8,50ad509a,Parker-Myers,a73d3ec3-89f,11fd1fc5,Medicare
+aa00bdf5,7b52c6d3,Clark Group,a93aba74-09a,e0904244,PPO
+1fc5cec7,59244658,Ball Inc,d5c3affd-ee7,ea6eb1c4,HMO
+53e2aaac,f1872ea8,Lang-Miller,14f73783-41d,aa858044,PPO
+c1f42766,15128e83,Lang-Miller,bcfe0a63-89c,5f21333f,HMO
+34c8df8d,622fd83f,"Diaz, Thomas and Horne",67ef087e-a79,45fc4447,PPO
+45211e8d,70c79de2,Lang-Miller,bcdc1285-a63,764efb52,Medicaid
+0d5f6634,c7b5cc33,Clark Group,55627058-15f,b443e957,Medicaid
+b9e5112d,706f188c,"Diaz, Thomas and Horne",807229ba-a42,accaf4df,HMO
+9f7316b6,19d99b49,Lang-Miller,a1ec9166-236,3a942b5b,HMO
+04d9b64c,1c878dfe,"Diaz, Thomas and Horne",cc41feca-7dc,54939d03,PPO
+4ce21ebe,1433a6e8,Parker-Myers,73e85f3e-60e,72848d02,PPO
+f6e7ad17,83df5127,Lang-Miller,3284d535-318,c0c60353,HMO
+4dcddf56,403bae27,Ball Inc,b635b911-b28,85908761,Medicare
+954d8ea2,0a24ce51,Clark Group,ef247a41-b2b,75ff2921,HMO
+f2b21817,8097517c,Lang-Miller,d77d6dbc-c1b,a45c0de1,Medicare
+30e99a21,be2028ed,Ball Inc,e0b99fb3-571,efa23e07,HMO
+26d2faeb,76b7778f,Lang-Miller,85149b95-1a5,070a0f95,Medicaid
+710ff27f,cc7eae39,Lang-Miller,6417b958-b67,26f97141,Medicare
+886ce270,65e1a9d3,"Diaz, Thomas and Horne",31dcb8bb-dec,fe359874,HMO
+70a2ff9b,eb356d46,Parker-Myers,15ff3d58-12c,b11afaca,Medicaid
+61122ec9,d90bd6cc,"Diaz, Thomas and Horne",31f65c24-8c5,4b91313a,Medicare
+e00b3d03,38db7b83,Lang-Miller,7191a05c-787,0b63cd2e,Medicare
+d1e8920d,ce09841f,Ball Inc,110f27a2-4d9,3143b524,Medicare
+8cb6191e,c14aa52e,Lang-Miller,a189a71e-f2c,1621caa5,HMO
+ccb92031,9d4012ec,Ball Inc,5ebba988-184,755ab360,Medicare
+160d7dd2,84d1c383,"Diaz, Thomas and Horne",7c921680-ce3,0c4de541,HMO
+8de528d1,231b9abb,"Diaz, Thomas and Horne",cbdd9c95-2ff,85198baa,Medicaid
+dd0cfe1b,e2e09c5d,Ball Inc,c4481340-a91,cd536a3b,Medicare
+c3d2f217,e21df61d,Clark Group,33b800ba-a55,1d953bb0,Medicaid
+099f9a1c,0585ecd4,Parker-Myers,abb80cec-714,dfa2df92,HMO
+170e0320,cc2885b1,Clark Group,587441cc-2e3,c66b07d9,Medicare
+60e8330c,e491a8fd,"Diaz, Thomas and Horne",ad73de5c-cfb,d5150fbe,PPO
+c2001aa2,2ae3e635,Ball Inc,d7c6b026-c69,d1b46974,PPO
+18800388,ad6fb37c,Parker-Myers,603dc678-eec,b9c2734d,Medicaid
+176fec2e,2034b740,Ball Inc,b3fa9af6-973,dd266f44,Medicaid
+915a348a,35486ad2,"Diaz, Thomas and Horne",1d01d078-66d,d6e27cc5,Medicare
+7c84633b,2777d360,Parker-Myers,fa8d86db-b45,f8bd8dfa,Medicaid
+4159ff15,fb95e50b,Parker-Myers,b37dd38f-ebc,d52d708d,PPO
+514b3002,7209d5f5,Lang-Miller,60532300-1e5,84f39458,HMO
+ff1b9654,45fb9749,Lang-Miller,f2381607-e8b,e2f36564,Medicaid
+8966a8dc,9b12a8fc,"Diaz, Thomas and Horne",92be36cc-536,4e5a947e,Medicaid
+cd9f01c8,12941f18,Ball Inc,85fb6b70-a5f,dd0b25f4,HMO
+53abdbc3,9926151d,Parker-Myers,85960eb3-db1,9d3e2062,Medicare
+bc2d1eca,d550909c,Parker-Myers,3887b728-9e4,0e0ffafa,PPO
+600d33fe,4c7e2af0,"Diaz, Thomas and Horne",5d6412d5-53d,031e0f90,PPO
+3ccd8345,6fdd1bbe,"Diaz, Thomas and Horne",1b94523a-cff,a36424a7,HMO
+535abd11,f80d5cb9,Lang-Miller,e6a5d20a-679,8669ea84,Medicaid
+6543747e,648294bd,Ball Inc,1b570b5f-6b4,fbd359a0,Medicaid
+ce7e6489,4c8298dc,Parker-Myers,fcd6cd4c-64b,95347e0c,Medicaid
+aa38db21,2b2973e2,"Diaz, Thomas and Horne",42204b7c-9d9,9969aa2b,PPO
+caddee38,925e37ff,Ball Inc,d6f0c746-68c,dcf32eed,PPO
+f56b9490,aa9acbb7,Ball Inc,173db7b6-a7e,8d383319,PPO
+dee23d62,b110fa0f,Lang-Miller,650bad2e-124,45732d06,Medicaid
+22f3ca86,85f42f43,Lang-Miller,4a71f956-cb8,8313476b,Medicaid
+faa7307e,6af45081,Clark Group,597dcb9a-ddd,d3d8794c,Medicare
+d494a9b6,032af957,Clark Group,c7c426a7-9c6,e80baea9,HMO
+1e4e18dd,43c44d07,Lang-Miller,7111387e-32d,6ddd2b07,Medicare
+acfb95d0,5cdc8efe,Ball Inc,0d2f35d6-7b3,397a93cb,Medicare
+3a2f0a56,ce6d48ec,"Diaz, Thomas and Horne",d3f68dfe-2df,cceede2f,Medicaid
+798b6b22,4843f8db,Lang-Miller,8f3f8bdc-b9a,ac405948,Medicare
+2d45f491,7d07373e,"Diaz, Thomas and Horne",21bc929c-a3e,09833f1f,Medicare
+f5553f5e,3aeb37fc,Ball Inc,90a0882b-2ad,66fa06ce,Medicaid
+9ca252b7,bef6b990,Clark Group,1ac0c3b3-112,bae9b4e3,HMO
+5609d382,bbe1cc57,Clark Group,d5d0fb34-d92,e66ee0b6,Medicare
+93105177,2e18df3d,Clark Group,681674b7-940,0b917297,Medicaid
+7b2f9497,d6ebf613,Ball Inc,a79d9195-c82,0bd7747e,Medicaid
+2b3a8ce8,65002b88,Ball Inc,17044dc1-c0f,56ec3518,PPO
+fa285a8c,141697ec,Ball Inc,48469b13-fdf,483b8fe9,Medicaid
+c491c617,1a39dd85,Clark Group,08a81f68-51f,6f1f8f6d,PPO
+c303f0b5,1f008bf8,Parker-Myers,5ba9edeb-a3d,0543c0cf,Medicare
+1e3826ad,7d163f98,"Diaz, Thomas and Horne",00cc5bd4-16d,97cded69,Medicare
+d7b4bdb0,9825f6c3,Parker-Myers,468f230b-a56,de04959e,PPO
+a7f96fdd,59cee83a,"Diaz, Thomas and Horne",6f4f4680-0f6,79e4167b,HMO
+eaf1f6c8,59748e3a,Clark Group,8bb07d4a-3c3,84c353ea,Medicaid
+19cc7e0c,e09713ed,Ball Inc,5dcbb4ee-c69,d12c32e4,Medicare
+11bb066c,1d499097,Clark Group,82e06f35-514,8fafd533,Medicare
+da27b766,3ee7f49f,Ball Inc,29c33c68-637,be425470,Medicaid
+83c34cb3,86c11cbf,Lang-Miller,09520398-eef,ae903616,Medicare
+907458f8,c5cc9f31,Lang-Miller,19a8c4a0-fb4,5adc1de7,Medicare
+9d7c0d32,be23f547,Ball Inc,36e99f12-cd5,1b585a0d,PPO
+10aae16b,378fa82a,Lang-Miller,211891ce-d74,465d1f7b,HMO
+12cb4333,30f60e98,Parker-Myers,18fc0899-7a5,1b77ffae,HMO
+abdf6370,eb4973f2,Ball Inc,2d62d976-38a,e516b01e,HMO
+d5764845,be47d642,Ball Inc,c1dde3b7-6ff,349d72f7,Medicare
+353114b2,d1897352,"Diaz, Thomas and Horne",f9e65f2b-50b,c1f2e89f,HMO
+0fe91d1f,dfa42c5f,Ball Inc,c2466bf8-c74,d68bc8cb,HMO
+70071578,724c97fd,Clark Group,fc96c8fd-564,b35ad82c,HMO
+57b7b6f6,ca143953,Parker-Myers,90e01e8f-cb0,95986f09,HMO
+97e7c560,760e3338,Lang-Miller,93066846-e16,460c3ac2,Medicaid
+33ff8f1b,3e67b026,"Diaz, Thomas and Horne",73cf99b2-640,94b02f23,HMO
+582b280c,270e4345,Parker-Myers,48908ecc-a29,d281084c,PPO
+ec650ae0,c8fc5472,Clark Group,32649f9f-67e,831c5fda,Medicaid
+6f0c09da,8239ea96,Lang-Miller,74821766-4aa,dac32250,PPO
+a8bf79d1,70e062d5,Clark Group,03d5d7a0-8da,15671186,HMO
+9f34916b,823951f3,Parker-Myers,0924c018-fc9,101f60fa,PPO
+5fc63c70,7f489426,Parker-Myers,500afe24-4e6,41259256,Medicare
+5a68e493,efbe6b54,"Diaz, Thomas and Horne",61cc16a6-396,f2182a59,Medicare
+449aa51b,0df74c42,Lang-Miller,cfd6e32f-cab,a73976f5,Medicaid
+08a70dfe,eb139ffd,"Diaz, Thomas and Horne",99b4529b-8e4,371ba4cc,HMO
+40049e55,87f3fb83,Ball Inc,a28ca30e-637,e55f1598,Medicaid
+4586b0e0,f91d8cf0,"Diaz, Thomas and Horne",071d03e9-a4e,6d57905b,Medicaid
+e1b57f11,5ea667a7,Parker-Myers,8547d4cb-19f,8cec1988,HMO
+e4c41a7f,d79d3cab,Clark Group,2dbe3b21-0c0,d639b4a7,Medicare
+bbaccea6,5fe8db33,Lang-Miller,55ed9305-93b,26428f00,Medicare
+6d143bef,5ff2853f,"Diaz, Thomas and Horne",ddca9058-704,dd4560f7,PPO
+7eb6950b,8056fecf,Clark Group,13e58388-d49,05d3e477,PPO
+892b18ba,538ecfd8,Lang-Miller,9dd6e282-ab6,20797870,HMO
+8d765b31,701bf31c,Clark Group,b3c16ec4-d32,41cbb66a,PPO
+ba66a6cb,1a1cf855,Clark Group,a0696337-520,4fd9e90c,PPO
+a3ad756c,b88062f8,Lang-Miller,745c707a-36f,b92d3195,Medicaid
+9c8e340e,5697617e,Lang-Miller,709c693e-43f,51ab0795,Medicare
+fa6fd2b7,e20cedf9,"Diaz, Thomas and Horne",199dd5d5-2b8,a512171e,PPO
+d9ff082e,590c3fe9,Clark Group,f11da8b9-60d,5a86c198,Medicare
+fe9b3ac0,3dc24eeb,Clark Group,bf37310e-a8a,f42a7c73,HMO
+4f6ff369,8da5befb,"Diaz, Thomas and Horne",3b32bac9-02c,e9c4a006,Medicare
+e2ea36da,a1b636a5,Clark Group,d8d76989-1c7,78704717,PPO
+22c00be5,8cc8a68d,Clark Group,1d83b884-f39,5166e1ed,Medicaid
+0684de99,40ac8cc6,Lang-Miller,b1755b99-e30,8a38799f,HMO
+5ada68f8,c269bbb1,"Diaz, Thomas and Horne",3dde09af-234,1c871050,Medicare
+899ca48a,bb6a4c72,Lang-Miller,478fc904-12d,c3f8dd27,Medicare
+a73e1525,50da8aac,"Diaz, Thomas and Horne",f9efeaaa-fd8,9b8213c9,Medicare
+d158214b,9e3824f3,Clark Group,c4ee0d9f-09d,78dcf61d,Medicaid
+41701cd9,b644f7c4,"Diaz, Thomas and Horne",0eab5bcd-03f,317f2973,Medicaid
+a1791d55,c555b54f,Parker-Myers,d27f3cce-98b,9b58400a,Medicaid
+cb272825,f27aa511,Ball Inc,08d66161-e11,559c3605,Medicare
+d0ba1aa0,97c71737,Lang-Miller,8ff59b62-8d3,c1371819,Medicaid
+e496fa63,eb8a7c3c,Lang-Miller,da99eee1-67f,07e4b12c,PPO
+76bb38e0,1972226c,Ball Inc,5b05717d-403,8e3e8dab,PPO
+d2a817e1,995e3a4d,Clark Group,0b1f1d50-02e,ce513eaa,HMO
+5c51bc0d,eb38362f,Ball Inc,9c96e7fa-4f7,f1e77d48,HMO
+afed268c,200ab591,Lang-Miller,62ba8491-bae,16b35a5b,Medicare
+e68e87f8,192040a2,"Diaz, Thomas and Horne",47f4e977-645,0ef135c2,PPO
+13bcf35f,34112121,Lang-Miller,53769e95-e18,c03d635a,Medicare
+2e03a5ea,fe55f154,"Diaz, Thomas and Horne",674a4f79-68f,8c20796e,Medicaid
+8171f436,f4e1f2fb,"Diaz, Thomas and Horne",0f2a9a98-f64,d5bae7e5,HMO
+8bac80ee,6098c92c,Lang-Miller,b64d3b44-ee8,e86abf96,Medicare
+ad8ec148,b0f2c3ad,Clark Group,131b103a-880,9192d126,Medicare

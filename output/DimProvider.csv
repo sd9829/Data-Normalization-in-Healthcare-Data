@@ -1,0 +1,182 @@
+provider_id,doctor_name,doctor_title,doctor_department
+1,George Medina,DO,Structural engineer
+2,Steven Mason,MD,Marine scientist
+3,Timothy Dominguez,NP,Structural engineer
+4,Jesus Bryant,PA,Trade mark attorney
+5,Michael Rios,DO,Estate manager/land agent
+6,Steven Mason,MD,Trade mark attorney
+7,Jesus Bryant,MD,Marine scientist
+8,George Medina,PA,Trade mark attorney
+9,Timothy Dominguez,MD,Trade mark attorney
+10,Jesus Bryant,MD,Research scientist (physical sciences)
+11,Timothy Dominguez,NP,Research scientist (physical sciences)
+12,Timothy Ochoa,MD,Estate manager/land agent
+13,Steven Mason,DO,Structural engineer
+14,Dorothy Bell,MD,Trade mark attorney
+15,Timothy Ochoa,NP,Research scientist (physical sciences)
+16,Michael Rios,DO,Prison officer
+17,Dorothy Bell,NP,Research scientist (physical sciences)
+18,Michael Rios,PA,Estate manager/land agent
+19,Steven Mason,MD,Research scientist (physical sciences)
+20,George Medina,NP,Marine scientist
+21,Michael Rios,NP,Prison officer
+22,George Medina,MD,Research scientist (physical sciences)
+23,Timothy Dominguez,MD,Research scientist (physical sciences)
+24,Steven Mason,MD,Estate manager/land agent
+25,Timothy Dominguez,MD,Estate manager/land agent
+26,Timothy Ochoa,DO,Structural engineer
+27,Steven Mason,NP,Prison officer
+28,Thomas Jackson,PA,Trade mark attorney
+29,Jesus Bryant,DO,Research scientist (physical sciences)
+30,Timothy Ochoa,PA,Marine scientist
+31,Thomas Jackson,NP,Estate manager/land agent
+32,Dorothy Bell,DO,Trade mark attorney
+33,Michael Rios,DO,Research scientist (physical sciences)
+34,George Medina,MD,Prison officer
+35,Timothy Ochoa,MD,Marine scientist
+36,Dorothy Bell,NP,Structural engineer
+37,Thomas Jackson,MD,Research scientist (physical sciences)
+38,George Medina,DO,Research scientist (physical sciences)
+39,Thomas Jackson,MD,Prison officer
+40,Thomas Jackson,NP,Marine scientist
+41,Steven Mason,PA,Estate manager/land agent
+42,George Medina,PA,Marine scientist
+43,Timothy Ochoa,MD,Research scientist (physical sciences)
+44,Thomas Jackson,PA,Prison officer
+45,Michael Rios,PA,Structural engineer
+46,Dorothy Bell,NP,Prison officer
+47,Dorothy Bell,PA,Research scientist (physical sciences)
+48,Michael Rios,NP,Research scientist (physical sciences)
+49,Timothy Dominguez,PA,Prison officer
+50,Steven Mason,NP,Marine scientist
+51,Steven Mason,PA,Trade mark attorney
+52,Thomas Jackson,PA,Research scientist (physical sciences)
+53,Michael Rios,MD,Research scientist (physical sciences)
+54,Jesus Bryant,MD,Structural engineer
+55,Timothy Dominguez,PA,Structural engineer
+56,Dorothy Bell,MD,Prison officer
+57,Timothy Ochoa,NP,Marine scientist
+58,Thomas Jackson,DO,Research scientist (physical sciences)
+59,Thomas Jackson,MD,Estate manager/land agent
+60,Steven Mason,DO,Research scientist (physical sciences)
+61,Timothy Ochoa,NP,Estate manager/land agent
+62,Michael Rios,NP,Structural engineer
+63,Timothy Ochoa,PA,Estate manager/land agent
+64,Steven Mason,MD,Structural engineer
+65,Timothy Dominguez,MD,Prison officer
+66,Timothy Ochoa,DO,Trade mark attorney
+67,Thomas Jackson,DO,Trade mark attorney
+68,Michael Rios,DO,Marine scientist
+69,George Medina,PA,Estate manager/land agent
+70,Dorothy Bell,NP,Trade mark attorney
+71,Timothy Ochoa,PA,Research scientist (physical sciences)
+72,George Medina,NP,Estate manager/land agent
+73,Thomas Jackson,DO,Estate manager/land agent
+74,George Medina,DO,Prison officer
+75,Timothy Ochoa,DO,Estate manager/land agent
+76,Michael Rios,MD,Prison officer
+77,Thomas Jackson,PA,Estate manager/land agent
+78,Jesus Bryant,PA,Prison officer
+79,Timothy Dominguez,MD,Marine scientist
+80,Timothy Ochoa,MD,Structural engineer
+81,Jesus Bryant,MD,Prison officer
+82,Timothy Dominguez,DO,Structural engineer
+83,Jesus Bryant,NP,Trade mark attorney
+84,Michael Rios,PA,Marine scientist
+85,Jesus Bryant,DO,Trade mark attorney
+86,George Medina,DO,Estate manager/land agent
+87,George Medina,MD,Estate manager/land agent
+88,Michael Rios,NP,Marine scientist
+89,Timothy Ochoa,DO,Marine scientist
+90,Dorothy Bell,MD,Marine scientist
+91,Steven Mason,DO,Marine scientist
+92,Dorothy Bell,DO,Research scientist (physical sciences)
+93,Timothy Dominguez,DO,Marine scientist
+94,Dorothy Bell,PA,Estate manager/land agent
+95,Jesus Bryant,NP,Prison officer
+96,Dorothy Bell,PA,Trade mark attorney
+97,Dorothy Bell,NP,Marine scientist
+98,Thomas Jackson,PA,Structural engineer
+99,Timothy Dominguez,MD,Structural engineer
+100,Dorothy Bell,NP,Estate manager/land agent
+101,Michael Rios,PA,Research scientist (physical sciences)
+102,Jesus Bryant,PA,Research scientist (physical sciences)
+103,Timothy Ochoa,PA,Prison officer
+104,Jesus Bryant,PA,Estate manager/land agent
+105,Timothy Ochoa,MD,Prison officer
+106,Dorothy Bell,PA,Structural engineer
+107,Michael Rios,NP,Estate manager/land agent
+108,George Medina,MD,Structural engineer
+109,Timothy Dominguez,NP,Prison officer
+110,Dorothy Bell,DO,Prison officer
+111,George Medina,PA,Research scientist (physical sciences)
+112,Steven Mason,NP,Structural engineer
+113,George Medina,NP,Prison officer
+114,Michael Rios,MD,Marine scientist
+115,Dorothy Bell,DO,Estate manager/land agent
+116,Thomas Jackson,MD,Structural engineer
+117,Timothy Dominguez,PA,Estate manager/land agent
+118,Jesus Bryant,PA,Marine scientist
+119,Thomas Jackson,DO,Structural engineer
+120,Timothy Ochoa,NP,Trade mark attorney
+121,Dorothy Bell,MD,Structural engineer
+122,Dorothy Bell,MD,Estate manager/land agent
+123,George Medina,NP,Research scientist (physical sciences)
+124,Michael Rios,MD,Structural engineer
+125,Steven Mason,PA,Prison officer
+126,Timothy Ochoa,MD,Trade mark attorney
+127,Timothy Dominguez,NP,Marine scientist
+128,Timothy Dominguez,NP,Estate manager/land agent
+129,Steven Mason,PA,Research scientist (physical sciences)
+130,Jesus Bryant,NP,Estate manager/land agent
+131,Jesus Bryant,DO,Prison officer
+132,Jesus Bryant,NP,Marine scientist
+133,George Medina,NP,Trade mark attorney
+134,Michael Rios,DO,Trade mark attorney
+135,Steven Mason,DO,Trade mark attorney
+136,Steven Mason,PA,Structural engineer
+137,Timothy Ochoa,DO,Research scientist (physical sciences)
+138,Thomas Jackson,NP,Research scientist (physical sciences)
+139,Jesus Bryant,NP,Research scientist (physical sciences)
+140,Timothy Dominguez,PA,Trade mark attorney
+141,Thomas Jackson,PA,Marine scientist
+142,Steven Mason,NP,Estate manager/land agent
+143,Michael Rios,DO,Structural engineer
+144,Steven Mason,MD,Prison officer
+145,Jesus Bryant,DO,Marine scientist
+146,Jesus Bryant,PA,Structural engineer
+147,Thomas Jackson,DO,Prison officer
+148,Michael Rios,NP,Trade mark attorney
+149,Dorothy Bell,DO,Marine scientist
+150,Jesus Bryant,NP,Structural engineer
+151,George Medina,DO,Trade mark attorney
+152,Timothy Dominguez,DO,Estate manager/land agent
+153,Timothy Ochoa,PA,Structural engineer
+154,Dorothy Bell,PA,Marine scientist
+155,Thomas Jackson,NP,Prison officer
+156,Steven Mason,NP,Trade mark attorney
+157,Michael Rios,MD,Estate manager/land agent
+158,Timothy Dominguez,PA,Research scientist (physical sciences)
+159,Thomas Jackson,NP,Trade mark attorney
+160,Michael Rios,MD,Trade mark attorney
+161,Michael Rios,PA,Prison officer
+162,George Medina,MD,Marine scientist
+163,Thomas Jackson,NP,Structural engineer
+164,Timothy Dominguez,PA,Marine scientist
+165,Steven Mason,PA,Marine scientist
+166,Timothy Dominguez,DO,Research scientist (physical sciences)
+167,George Medina,MD,Trade mark attorney
+168,Timothy Ochoa,PA,Trade mark attorney
+169,Jesus Bryant,MD,Trade mark attorney
+170,George Medina,NP,Structural engineer
+171,Thomas Jackson,MD,Trade mark attorney
+172,Thomas Jackson,MD,Marine scientist
+173,George Medina,PA,Structural engineer
+174,Timothy Dominguez,DO,Trade mark attorney
+175,Timothy Dominguez,NP,Trade mark attorney
+176,Steven Mason,NP,Research scientist (physical sciences)
+177,Michael Rios,PA,Trade mark attorney
+178,Timothy Ochoa,DO,Prison officer
+179,Steven Mason,DO,Estate manager/land agent
+180,Thomas Jackson,DO,Marine scientist
+181,Dorothy Bell,MD,Research scientist (physical sciences)
